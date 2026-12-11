@@ -3,7 +3,7 @@ package model;
 public class Furgone extends Veicolo{
     private double capacitaCaricoKg;
 
-    Furgone(double capacitaCaricoKg, String targa, String marca, int annoImmatricolazione, double costoGiornaliero){
+    public Furgone(double capacitaCaricoKg, String targa, String marca, int annoImmatricolazione, double costoGiornaliero){
         super(targa, marca, annoImmatricolazione, costoGiornaliero);
         this.capacitaCaricoKg = capacitaCaricoKg;
     }
